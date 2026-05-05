@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>poster coiffeur Premium</title>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@300;400;600&display=swap');
+            :root {
+            --gold: #c5a059;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f4f4f4;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Conteneur du poster */
+        .poster {
+            width: 380px;
+            height: 600px;
+            background-color: var(--dark);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border: 8px solid var(--white);
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        /* Effet de texture de fond */
+        .poster::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1000') no-repeat center center;
+            background-size: cover;
+            opacity: 0.3;
+            z-index: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 1;
+            padding: 40px 20px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            color: var(--gold);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            margin: 40px 0;
+        }
+
+        .main-title h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            line-height: 1;
+            margin: 0;
+            font-style: italic;
+        }
+
+        .main-title p {
+            font-size: 0.9rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            margin-top: 10px;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .services {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+            padding: 15px 0;
+        }
+
+        .services li {
+            font-size: 0.8rem;
+            margin: 8px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .offer {
+            background-color: var(--gold);
+            color: var(--dark);
+            padding: 10px;
+            font-weight: 600;
+            transform: rotate(-2deg);
+            width: fit-content;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            margin-top: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid var(--gold);
+            padding: 12px 25px;
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--gold);
+            color: var(--dark);
+        }
+
+        .contact-info {
+            font-size: 0.7rem;
+            margin-top: 20px;
+            opacity: 0.8;
+        }
+    </style>
+    </head>
+    <body>
+        <div class="poster">
+            <div class="content">
+                <header>
+                    <h2>l'Atelier</h2>
+                </header>
+                <div class="main-title">
+                   <h1>L'Art de la<br>Coupe</h1>
+                   <p>Barbier & Coiffeur</p>
+                </div>
+                <ul class="services">
+                <li>Coupe Homme / Femme</li>
+                <li>Taille de Barbe Traditionnelle</li>
+                <li>Soin & Massage Cuir Chevelu</li>
+                <li>Coloration Signature</li>
+            </ul>
+
+            <div class="offer">
+                -20% SUR VOTRE 1ÈRE VISITE
+            </div>
+
+            <footer>
+                <a href="#" class="cta-btn">PRENDRE RENDEZ-VOUS</a>
+                <div class="contact-info">
+                    12 RUE DU COMMERCE, VALENCIENNES<br>
+                    03 27 XX XX XX
+                </div>
+            </footer>
+        </div>
+    </div>
+    </body>
+</html>
